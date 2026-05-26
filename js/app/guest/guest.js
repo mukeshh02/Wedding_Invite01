@@ -255,10 +255,10 @@ export const guest = (() => {
         const url = new URL('https://calendar.google.com/calendar/render');
         const data = new URLSearchParams({
             action: 'TEMPLATE',
-            text: 'The Wedding of Wahyu and Riski',
-            dates: `${formatDate('2023-03-15 10:00')}/${formatDate('2023-03-15 11:00')}`,
-            details: 'Tanpa mengurangi rasa hormat, kami mengundang Anda untuk berkenan menghadiri acara pernikahan kami. Terima kasih atas perhatian dan doa restu Anda, yang menjadi kebahagiaan serta kehormatan besar bagi kami.',
-            location: 'RT 10 RW 02, Desa Pajerukan, Kec. Kalibagor, Kab. Banyumas, Jawa Tengah 53191.',
+            text: '45th Wedding Anniversary - Jagdishlal & Shanti Devi Bhutada',
+            dates: `${formatDate('2026-05-24 10:30')}/${formatDate('2026-05-24 14:30')}`,
+            details: 'On the auspicious occasion of celebrating 45 glorious years of togetherness and a beautiful marital journey, we cordially invite you to the 45th Wedding Anniversary Celebration and Family Get Together of Mr. Jagdishlal Bhutada & Mrs. Shanti Devi Bhutada.',
+            location: 'Tandula Resort, near Balod',
             ctz: config.get('tz'),
         });
 
